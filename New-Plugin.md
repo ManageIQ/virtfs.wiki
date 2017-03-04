@@ -590,12 +590,8 @@ Run the script, and if the directory contents are printed, you verified your FS!
 
 For 'real' filesystems, the plugin author will need to generate a 'blocklike device' image and populate it w/ the necessary test data.
 
-Because large block image files are not condusive to source repository systems and automated build systems, [virtfs-camcorderfs](https://github.com/ManageIQ/virtfs-camcorderfs) can be used to record and playback disk interactions in local dev environment, recording text based 'cassettes' which may be used to replicate disk interactions. See virtfs-camcorderfs for usage details. See virtfs-camcorderfs for more details.
-
+Because large block image files are not condusive to source repository systems and automated build systems, [virtfs-camcorderfs](https://github.com/ManageIQ/virtfs-camcorderfs) can be used to record and playback disk interactions in local dev environment, recording text based 'cassettes' which may be used to replicate disk interactions. See virtfs-camcorderfs for usage details.
 ---
 ## Next Steps
 
-We added barebones basic filesystem functionality for our hellofs filesystem
-backend. From here, we can continue expanding upon this, providing
-read, write, and query support. Once implemented, VirtFS will use this
-filesystem like every other, providing interchangeably with all other filesystems!
+We added barebones basic VirtFS functionality for our hellofs filesystem backend. From here, we can continue expanding upon this, providing read, write, and query support. Once implemented, VirtFS will use this filesystem like every other, providing seamless interchangeably!
