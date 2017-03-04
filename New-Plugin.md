@@ -47,7 +47,7 @@ Eventually this will be implemented via a separate abstraction hierarchy, but fo
 ---
 ## Core functionality
 
-First we will define the core 'FS' class providing our filesystem interface:
+First we will define the FS class providing our filesystem interface:
 
 ### lib/virtfs/hellofs/fs.rb
 ```ruby
@@ -98,8 +98,7 @@ required by hellofs and we specify various core callbacks needed by VirtFS (part
 the **#unmount** and **#thin_interface?** methods, see [this](https://github.com/ManageIQ/virtfs/blob/master/README.md) for more details on thin vs.
 thick interfaces).
 
-The superblock class for HelloFS is simple, we implement our 'filesystem' through
-as simple json array, passed into virtfs on instantiation
+The superblock class for HelloFS is simple, we implement our 'filesystem' through a simple json array, passed into virtfs on instantiation
 
 ### lib/virtfs/hellofs/superblock.rb
 ```ruby
@@ -127,7 +126,7 @@ end # module VirtFS::Hello
 ---
 ## VirtFS API
 
-In the previous section the core file class included two mixins, DirClassMethods and FileClassMethods implementing the core VirtFS filesystem interface.
+In the previous section the core fs class included two mixins, DirClassMethods and FileClassMethods implementing the VirtFS filesystem interface.
 
 ### lib/virtfs/hellofs/fs/dir_class_methods.rb
 ```ruby
@@ -197,7 +196,7 @@ module VirtFS::HelloFS
 end # module VirtFS::HelloFS
 ```
 
-This module implements the standard ruby **Dir Class** operations including retrieving & modifying directory contents, and checking for file existence.
+This module implements the standard Ruby **Dir Class** operations including retrieving & modifying directory contents, and checking for file existence.
 
 Particularly noteworthy is the **get_dir** method which returns the FS specific dir instance.
 
