@@ -25,7 +25,7 @@ Create a new working directory with the following contents:
                  Gemfile
 ```
 
-**TODO**: a generator [patches are welcome! :-D]
+**TODO**: a generator [patches are welcome!]
 
 ---
 
