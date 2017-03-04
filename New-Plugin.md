@@ -98,7 +98,7 @@ required by hellofs and we specify various core callbacks needed by VirtFS (part
 the **#unmount** and **#thin_interface?** methods, see [this](https://github.com/ManageIQ/virtfs/blob/master/README.md) for more details on thin vs.
 thick interfaces).
 
-The superblock class for HelloFS is simple, we implement our 'filesystem' through a simple json array, passed into virtfs on instantiation
+The superblock class for HelloFS is simple, we implement our 'filesystem' through a simple json map, passed into virtfs on instantiation
 
 ### lib/virtfs/hellofs/superblock.rb
 ```ruby
