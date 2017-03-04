@@ -587,7 +587,7 @@ Run the script, and if the directory contents are printed, you verified your FS!
 ---
 ## Testing
 
-[rspec](http://rspec.info/) and [factory_girl](https://github.com/thoughtbot/factory_girl were added as development dependencies to the project and testing the new filesystem is as simple as adding new unit tests.
+[rspec](http://rspec.info/) and [factory_girl](https://github.com/thoughtbot/factory_girl) were added as development dependencies to the project and testing the new filesystem is as simple as adding new unit tests.
 
 For 'real' filesystems, the plugin author will need to generate a 'blocklike device' image and populate it w/ the necessary test data.
 
