@@ -365,7 +365,7 @@ Here we see many **methods** are **not yet implemented**. This is **OK** for the
 ---
 ## File and Dir classes
 
-The final missing piece of the puzzle is the file and dir classes. These provide standard interfaces which VirtFS can extract file and dir information.
+The final missing piece of the puzzle is the File and Dir classes. These provide standard interfaces which VirtFS can extract file and dir information.
 
 ### lib/virtfs/hello/file.rb
 ```ruby
@@ -449,7 +449,7 @@ module VirtFS::HelloFS
 end # module VirtFS::HelloFS
 ```
 
-Again these are fairly straightforward, providing access to the underlying JSON map in a 'filesystem-like' manner.
+Again these are fairly straightforward, providing access to the underlying JSON map in a filesystem-like manner.
 
 ---
 ## Polish
